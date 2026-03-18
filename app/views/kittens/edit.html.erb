@@ -1,0 +1,4 @@
+<h1>Edit Kitten</h1>
+<%= render 'form' %>
+<%= button_to "Delete", @kitten, method: :delete, data: { confirm: "Sure?" } %>
+<%= link_to "Back to All Kittens", kittens_path %>
